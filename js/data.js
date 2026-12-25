@@ -27,7 +27,7 @@ const PORTFOLIO_DATA = {
     intro:
       "I am a final-year Mechanical Engineering undergraduate at the University of Moratuwa, specialising in Aeronautical Engineering. My work combines simulation, experimental validation, and practical engineering design across flight dynamics, propulsion, aerodynamics, and aircraft systems.",
     location: "Sri Lanka",
-    email: "manthapasandul@gmail.com",
+    email: "manithapasandul@gmail.com",
     phone: "+94 77 000 0000", // Replace with your current phone number
     cvUrl: "assets/cv/Manitha_CV.pdf?v=3",
     profileImage: "assets/images/profile.jpg",
