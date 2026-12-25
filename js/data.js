@@ -546,7 +546,11 @@ const PORTFOLIO_DATA = {
           summary:
             "Designed a 40 cm wingspan glider, using XFLR5 for aerofoil selection and MATLAB for finite-wing analysis and tail sizing. I then fabricated the airframe and validated its predicted lift and drag characteristics through wind-tunnel testing.",
           tools: ["XFLR5", "MATLAB", "Fabrication", "Wind-Tunnel Testing"],
-          // No photo yet: add an "image" path here and the card will show it.
+          // Two or more images turn the card picture into a slideshow.
+          images: [
+            { src: "assets/images/projects/wind-tunnel-glider/wind-tunnel-test.webp", caption: "The small-scale glider mounted on the test rig at the wind tunnel", position: "center 15%" },
+            { src: "assets/images/projects/wind-tunnel-glider/wing-cad.webp", caption: "CAD model of the glider wing structure", fit: "contain" },
+          ],
         },
       ],
     },

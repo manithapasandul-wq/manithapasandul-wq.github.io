@@ -307,6 +307,8 @@
    * ------------------------------------------------------------------ */
   function initExperienceSlideshows() {
     $$("[data-slideshow]").forEach((wrap) => {
+      if (wrap.dataset.slideshowReady) return;
+      wrap.dataset.slideshowReady = "true";
       const slides = $$(".exp-slide", wrap);
       const dots = $$(".exp-dot", wrap);
       if (slides.length < 2) return;
@@ -374,6 +376,25 @@
    * ------------------------------------------------------------------ */
   const projectLookup = new Map();
 
+  // Card picture for projects with an "images" list; same markup as the experience slideshow.
+  function projectSlideshow(images) {
+    return `
+                <div class="exp-media project-card-slides" data-slideshow>
+                  <div class="exp-slides">
+                    ${images
+                      .map(
+                        (img, i) => `<figure class="exp-slide${i === 0 ? " is-active" : ""}${img.fit === "contain" ? " is-contained" : ""}" data-slide="${i}"><img src="${img.src}" alt="${img.caption}" loading="lazy"${img.position ? ` style="object-position: ${img.position}"` : ""} /></figure>`
+                      )
+                      .join("")}
+                  </div>
+                  <button class="exp-slide-nav previous" type="button" data-slide-prev aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg></button>
+                  <button class="exp-slide-nav next" type="button" data-slide-next aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg></button>
+                  <div class="exp-slide-dots" role="tablist">
+                    ${images.map((img, i) => `<button class="exp-dot${i === 0 ? " is-active" : ""}" type="button" data-slide-to="${i}" role="tab" aria-label="Image ${i + 1} of ${images.length}"></button>`).join("")}
+                  </div>
+                </div>`;
+  }
+
   function renderProjects() {
     const filterWrap = $("#project-filter");
     const container = $("#projects-container");
@@ -406,7 +427,7 @@
                 : !project.objectives ? "" : `<button class="see-more-btn" data-project-id="${project.id}">See More <svg class="icon"><use href="#icon-arrow-right"/></svg></button>`;
               return `
               <article class="project-card reveal">
-                ${project.image ? `<div class="project-card-img${project.imageFit === "contain" ? " is-contained" : ""}"><img src="${project.image}" alt="${project.title}" loading="lazy" /></div>` : ""}
+                ${project.images ? projectSlideshow(project.images) : project.image ? `<div class="project-card-img${project.imageFit === "contain" ? " is-contained" : ""}"><img src="${project.image}" alt="${project.title}" loading="lazy" /></div>` : ""}
                 <div class="project-card-body">
                   <h4>${project.title}</h4>
                   ${blurb}
@@ -436,6 +457,7 @@
     });
 
     // Modal open triggers
+    initExperienceSlideshows();
     container.addEventListener("click", (e) => {
       const trigger = e.target.closest(".see-more-btn");
       if (!trigger) return;
