@@ -333,7 +333,7 @@ const PORTFOLIO_DATA = {
         { src: "assets/images/experience/moratuwa/instructor-portrait.webp", caption: "Department of Mechanical Engineering, University of Moratuwa" },
       ],
       type: "Academic Experience",
-      position: "Temporary Instructor",
+      position: "Temporary Instructor (equivalent to Graduate Teaching Assistant)",
       organisation: "Department of Mechanical Engineering, University of Moratuwa",
       period: "July 2026 — Present",
       summary: [
@@ -347,6 +347,7 @@ const PORTFOLIO_DATA = {
         "ME4220 – Principles of Naval Architecture",
       ],
       closing: [
+        "<strong>New Flight Dynamics practical:</strong> I designed a new laboratory practical based on the experimental flight-testing method from my final-year research. Students extract an aircraft\u2019s dynamic characteristics from real flight data, adding an experimental element to practicals that were previously simulation-based. It has been approved for future batches.",
         "This experience has strengthened my technical knowledge, communication, teaching, and problem-solving skills while allowing me to guide students in applying theoretical engineering concepts to practical problems.",
       ],
       achievements: [
