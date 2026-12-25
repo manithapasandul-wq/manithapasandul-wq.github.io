@@ -276,6 +276,9 @@ const PORTFOLIO_DATA = {
     {
       id: "falcon-e-racing",
       images: [
+        { src: "assets/images/experience/falcon/fss-2026-pit-straight.webp", caption: "E2 at Formula Student Spain 2026, Circuit de Barcelona-Catalunya" },
+        { src: "assets/images/experience/falcon/fss-2026-rear-wing.webp", caption: "E2\u2019s rear wing at Formula Student Spain 2026" },
+        { src: "assets/images/experience/falcon/fss-2026-car-14.webp", caption: "Car 14, representing Sri Lanka and the University of Moratuwa" },
         { src: "assets/images/experience/falcon/e2-night.webp", caption: "E2 with its completed aerodynamic package" },
         { src: "assets/images/experience/falcon/vehicle-launch.webp", caption: "E2 vehicle launch — Unleashed 2G" },
         { src: "assets/images/experience/falcon/e2-track.webp", caption: "E2 during track testing" },
@@ -289,6 +292,7 @@ const PORTFOLIO_DATA = {
       period: "University Project",
       summary: [
         "Served as an Aerodynamics Engineer for Falcon E Racing, Sri Lanka’s first Formula Student car project, leading the aerodynamic package development for the team’s second vehicle, E2. My work covered CFD-based aerodynamic optimisation, composite manufacturing, wing construction, assembly, and vehicle integration.",
+        "<strong>E2 placed 28th overall among 45 electric vehicle teams at Formula Student Spain 2026</strong>, held at the Circuit de Barcelona-Catalunya in August 2026.",
       ],
       details: [
         {
@@ -721,6 +725,13 @@ const PORTFOLIO_DATA = {
       year: "2017",
       description:
         "Completed the G.C.E. Ordinary Level examination with nine A grades.",
+    },
+    {
+      title: "28th Overall, Formula Student Spain 2026",
+      organisation: "Falcon E Racing, University of Moratuwa",
+      year: "August 2026",
+      description:
+        "Team result among 45 electric vehicle teams at the Circuit de Barcelona-Catalunya, representing Sri Lanka with E2.",
     },
     {
       title: "Aerodynamics Lead, Sri Lanka\u2019s First Formula Student Car",
