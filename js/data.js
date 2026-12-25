@@ -23,7 +23,7 @@ const PORTFOLIO_DATA = {
     name: "Manitha Pasandul",
     title: "Mechanical engineer, specialized in Aeronautical Stream",
     tagline:
-      "Mechanical Engineering graduate, specialized in the Aeronautical stream from the University of Moratuwa, Sri Lanka, with First Class Honours. Experienced in flight-dynamics modelling, aerodynamic design, CFD, structural analysis, and experimental flight testing through undergraduate research, Formula Student, and industrial training. As a prospective PhD student, I am interested in spacecraft and flight dynamics, aerospace propulsion, hypersonic aerodynamics, and experimental aerodynamics, particularly research combining computational modelling with experimental validation.",
+      "Mechanical Engineering graduate, specialized in the Aeronautical stream from the University of Moratuwa, Sri Lanka, with First Class Honours. Experienced in flight-dynamics modelling, aerodynamic design, CFD, structural analysis, and experimental flight testing through undergraduate research, Formula Student, and industrial training. As a prospective PhD student, I am interested in astrodynamics, spacecraft guidance and control, and hypersonic aerodynamics, particularly research that tests computational models against real data.",
     intro:
       "I am a final-year Mechanical Engineering undergraduate at the University of Moratuwa, specialising in Aeronautical Engineering. My work combines simulation, experimental validation, and practical engineering design across flight dynamics, propulsion, aerodynamics, and aircraft systems.",
     location: "Sri Lanka",
@@ -41,11 +41,11 @@ const PORTFOLIO_DATA = {
 
   about: {
     paragraphs: [
-      "I am a Mechanical Engineering graduate, specialized in the <strong>Aeronautical Stream</strong> at the University of Moratuwa, one of Sri Lanka’s leading engineering universities. My interests lie in flight dynamics, aerospace propulsion, computational aerodynamics, and experimental aerospace engineering.",
+      "I am a Mechanical Engineering graduate, specialized in the <strong>Aeronautical Stream</strong> at the University of Moratuwa, one of Sri Lanka’s leading engineering universities. My research interests lie in astrodynamics, spacecraft guidance and control, hypersonic aerodynamics, and flight dynamics.",
       "My primary research is my final-year project on fixed-wing UAV flight dynamics, which combines aerodynamic modelling, dynamic stability analysis, simulation, and flight-test data to evaluate and fine-tune UAV behaviour. As part of the research framework developed through this project, I designed, fabricated, instrumented, and flight-tested a complete fixed-wing UAV, enabling simulation results to be validated against actual flight performance.",
       "My other major projects include propeller design and performance analysis using Blade Element Theory, the analytical structural design of a sailplane wing, and the FEA modelling and experimental validation of an aircraft wing structure using a dedicated test apparatus. I also served as an aerodynamics engineer for Sri Lanka’s first Formula Student car project, leading the aerodynamic package development for the team’s second vehicle, E2.",
       "Together, these projects have provided me with a strong foundation in CFD, FEA, CAD, MATLAB, analytical modelling, data analysis, and experimental testing. My industrial training at SriLankan Airlines further connected this academic experience with practical aircraft engineering through exposure to the Engine Module, NDT, Structures, Paint and Composite, and Wheels and Brakes Workshops.",
-      "Looking ahead, I aim to build on this foundation through research in high-speed and hypersonic aerodynamics, aeroelasticity, propulsion and combustion systems, and flight dynamics and control. I am particularly interested in combining computational and experimental methods to analyse and optimise advanced aerospace systems. I am currently seeking research assistant, MSc, or PhD opportunities where I can develop this expertise at a deeper and more specialised level.",
+      "Looking ahead, I want to take this work from aircraft to spacecraft. My UAV research compared reduced-order predictions with flight-test data, and the differences showed me which modelling assumptions needed to improve. I hope to bring that approach to doctoral research in <strong>astrodynamics</strong>, spacecraft guidance and control, and <strong>hypersonic aerodynamics</strong>, which come together when a vehicle enters an atmosphere. My long-term goal is to help make space missions safer and more reliable through models that are both efficient and trustworthy. I am currently seeking PhD opportunities in these areas.",
     ],
     stats: [
       { value: "3.80/4", label: "Final CGPA" },
@@ -724,13 +724,13 @@ const PORTFOLIO_DATA = {
   ],
 
   interests: [
-    { name: "Computational Aerodynamics (CFD)", icon: "wind" },
-    { name: "Flight Dynamics and Control", icon: "send" },
-    { name: "Hypersonic Aerodynamics & Aerothermodynamics", icon: "hypersonic" },
-    { name: "Aeroelasticity & Fluid-Structure Interaction", icon: "aeroelastic" },
-    { name: "Aerospace Propulsion", icon: "rocket" },
-    { name: "Turbomachinery", icon: "turbine" },
-    { name: "Aeroacoustics", icon: "acoustics" },
-    { name: "Space Systems Engineering", icon: "satellite" },
+    { name: "Astrodynamics & Cislunar Dynamics", icon: "satellite" },
+    { name: "Spacecraft Guidance, Control & Estimation", icon: "robot" },
+    { name: "Trajectory Design & Optimisation", icon: "rocket" },
+    { name: "Hypersonic Aerodynamics & Atmospheric Entry", icon: "hypersonic" },
+    { name: "Space Domain Awareness & Planetary Defence", icon: "camera" },
+    { name: "Reduced-Order Modelling & Uncertainty", icon: "cube" },
+    { name: "Flight Dynamics & Uncrewed Aircraft", icon: "send" },
+    { name: "Experimental Aerodynamics & Flow Control", icon: "wind" },
   ],
 };
