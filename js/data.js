@@ -357,6 +357,31 @@ const PORTFOLIO_DATA = {
       ],
     },
     {
+      id: "sasnaka-foundation",
+      images: [
+        { src: "assets/images/experience/sasnaka/classroom-lesson.webp", caption: "Explaining a problem at the board" },
+        { src: "assets/images/experience/sasnaka/teaching-fractions.webp", caption: "Teaching fractions during a Sasnaka Foundation school program" },
+        { src: "assets/images/experience/sasnaka/one-to-one.webp", caption: "Working through a mathematics problem one-to-one" },
+        { src: "assets/images/experience/sasnaka/geometry-lesson.webp", caption: "Teaching a geometry lesson" },
+        { src: "assets/images/experience/sasnaka/volunteer-team.webp", caption: "The volunteer teaching team" },
+      ],
+      type: "Volunteer Experience",
+      position: "Volunteer Mathematics Teacher",
+      organisation: "Sasnaka Foundation, Sri Lanka",
+      period: "2022 — 2023",
+      summary: [
+        "My education was funded by Sri Lanka\u2019s free education system, and I have always felt a responsibility to give back. I volunteered with the Sasnaka Foundation, a Sri Lankan educational charity, teaching mathematics to Ordinary Level students in schools that were short of mathematics teachers.",
+      ],
+      responsibilities: [
+        "Taught mathematics in two-day school programs as part of a volunteer team.",
+        "Planned quizzes, games, and teaching materials with the team before each visit.",
+        "Used the games to work through mathematical problems and encourage students to ask questions.",
+      ],
+      closing: [
+        "Students often felt comfortable enough to ask us questions they would otherwise have kept to themselves. That experience still shapes how I teach and guide students today.",
+      ],
+    },
+    {
       id: "aeronautical-society",
       images: [
         { src: "assets/images/experience/society/bcas-crest.webp", caption: "Bandaranayake College Aeronautical Society" },
