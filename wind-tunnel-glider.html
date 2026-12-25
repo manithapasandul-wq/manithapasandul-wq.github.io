@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Design, fabrication and wind-tunnel testing of a 40 cm span glider, comparing measured lift and drag from -3 to 11 degrees with MATLAB predictions." />
+  <title>Wind-Tunnel Testing of a Small-Scale Glider | Manitha Pasandul</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=61" />
+
+  <script>
+    (function () {
+      const saved = localStorage.getItem("portfolio-theme");
+      const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+    })();
+  </script>
+</head>
+
+<body class="detail-page-body justify-copy">
+  <header class="detail-site-header">
+    <div class="container detail-navbar">
+      <a class="brand" href="index.html#home">Manitha Pasandul<span class="brand-accent">.</span></a>
+
+      <nav class="detail-nav-links" id="detail-nav-links" aria-label="Main navigation">
+        <a class="" href="index.html#home">Home</a>
+<a class="" href="index.html#about">About</a>
+<a class="" href="index.html#experience">Experience</a>
+<a class="" href="index.html#skills">Skills</a>
+<a class="active" href="index.html#projects">Projects</a>
+<a class="" href="index.html#contact">Contact</a>
+      </nav>
+      <div class="detail-nav-actions">
+        <button class="detail-icon-button" id="detail-theme-toggle" type="button" aria-label="Toggle theme">☾</button>
+        <button class="detail-icon-button" id="detail-menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="container full-experience-main">
+    <div class="experience-breadcrumb">
+      <a href="index.html#projects">Projects</a>
+      <span>/</span>
+      <span>Wind-Tunnel Testing of a Small-Scale Glider</span>
+    </div>
+
+    <section class="full-experience-hero has-media">
+      <span class="full-experience-kicker">Experimental Aerodynamics Project</span>
+      <h1 class="full-experience-title">Wind-Tunnel Testing of a Small-Scale Glider</h1>
+      <p class="full-experience-subtitle">Department of Mechanical Engineering &middot; University of Moratuwa</p>
+      <div class="full-experience-hero-body media-left">
+        <div class="exp-media experience-media-slideshow full-experience-hero-media is-uncropped" data-slideshow>
+          <div class="exp-slides">
+            <figure class="exp-slide is-active" data-slide="0"><img src="assets/images/projects/wind-tunnel-glider/wind-tunnel-test.webp" alt="The small-scale glider mounted on the test rig at the wind tunnel" loading="lazy" /></figure>
+            <figure class="exp-slide" data-slide="1"><img src="assets/images/projects/wind-tunnel-glider/wing-cad.webp" alt="CAD model of the glider wing structure" loading="lazy" /></figure>
+          </div>
+          <button class="exp-slide-nav previous" type="button" data-slide-prev aria-label="Previous image">&#8592;</button>
+          <button class="exp-slide-nav next" type="button" data-slide-next aria-label="Next image">&#8594;</button>
+          <div class="exp-slide-dots" role="tablist">
+            <button class="exp-dot is-active" type="button" data-slide-to="0" role="tab" aria-label="Image 1 of 2"></button>
+            <button class="exp-dot" type="button" data-slide-to="1" role="tab" aria-label="Image 2 of 2"></button>
+          </div>
+        </div>
+        <p class="full-experience-lead">
+          In this team project, a glider with a 40 cm wingspan was designed, fabricated, and tested in a wind tunnel. Its lift and drag were measured at 15 angles of attack, from &minus;3&deg; to 11&deg;, and compared with the values predicted during design.
+        </p>
+      </div>
+      <div class="experience-tag-row"><span class="tag">Wind-Tunnel Testing</span><span class="tag">Experimental Aerodynamics</span><span class="tag">XFLR5</span><span class="tag">MATLAB</span><span class="tag">Finite Wing Theory</span><span class="tag">Tail Sizing</span><span class="tag">CAD</span><span class="tag">Fabrication</span></div>
+    </section>
+    <div class="full-experience-layout is-single-column">
+      <div class="full-experience-content">
+
+<section class="experience-section-card media-top">
+  <h2>Design, Testing, and Results</h2>
+
+  <h3>Design and Fabrication</h3>
+  <p>
+    The aerofoil was selected in <strong>XFLR5</strong>. <strong>MATLAB</strong> was then used for the finite-wing analysis and tail sizing, and to predict the lift coefficient, drag coefficient, and lift-to-drag ratio before testing.
+  </p>
+  <p>
+    The wing was modelled in CAD as an open frame, with ribs joining the leading-edge and trailing-edge sections. The finished model has a covered wing, a tubular fuselage, and a separate tail.
+  </p>
+
+  <h3>Wind-Tunnel Test</h3>
+  <p>
+    The model was mounted on a test rig at the wind tunnel. Lift and drag coefficients were obtained at <strong>1&deg; steps from &minus;3&deg; to 11&deg;</strong>, giving 15 test points. Each point in the experimental graphs is a mean value, with bars showing its 95% confidence interval.
+  </p>
+
+  <h3>Experimental Results</h3>
+  <div class="exp-media experience-media-slideshow is-uncropped" data-slideshow>
+    <div class="exp-slides">
+      <figure class="exp-slide is-active" data-slide="0"><img src="assets/images/projects/wind-tunnel-glider/measured-cl.webp" alt="Measured lift coefficient against angle of attack, with 95% confidence intervals" loading="lazy" /></figure>
+      <figure class="exp-slide" data-slide="1"><img src="assets/images/projects/wind-tunnel-glider/measured-cd.webp" alt="Measured drag coefficient against angle of attack, with 95% confidence intervals" loading="lazy" /></figure>
+      <figure class="exp-slide" data-slide="2"><img src="assets/images/projects/wind-tunnel-glider/measured-ld.webp" alt="Measured lift-to-drag ratio against angle of attack, with 95% confidence intervals" loading="lazy" /></figure>
+    </div>
+    <button class="exp-slide-nav previous" type="button" data-slide-prev aria-label="Previous image">&#8592;</button>
+    <button class="exp-slide-nav next" type="button" data-slide-next aria-label="Next image">&#8594;</button>
+    <div class="exp-slide-dots" role="tablist">
+      <button class="exp-dot is-active" type="button" data-slide-to="0" role="tab" aria-label="Image 1 of 3"></button>
+      <button class="exp-dot" type="button" data-slide-to="1" role="tab" aria-label="Image 2 of 3"></button>
+      <button class="exp-dot" type="button" data-slide-to="2" role="tab" aria-label="Image 3 of 3"></button>
+    </div>
+  </div>
+  <p>
+    The lift measurements were consistent, with narrow confidence intervals across the range. The drag measurements were less certain, and this carried through to the lift-to-drag ratio: its best value was <strong>6.04 at 10&deg;</strong>, with an interval of roughly 4.5 to 7.6.
+  </p>
+
+  <h3>Comparison with Theory</h3>
+  <div class="exp-media experience-media-slideshow is-uncropped" data-slideshow>
+    <div class="exp-slides">
+      <figure class="exp-slide is-active" data-slide="0"><img src="assets/images/projects/wind-tunnel-glider/comparison-cl.webp" alt="Measured and theoretical lift coefficient against angle of attack" loading="lazy" /></figure>
+      <figure class="exp-slide" data-slide="1"><img src="assets/images/projects/wind-tunnel-glider/comparison-cd.webp" alt="Measured and theoretical drag coefficient against angle of attack" loading="lazy" /></figure>
+      <figure class="exp-slide" data-slide="2"><img src="assets/images/projects/wind-tunnel-glider/comparison-ld.webp" alt="Measured and theoretical lift-to-drag ratio against angle of attack" loading="lazy" /></figure>
+    </div>
+    <button class="exp-slide-nav previous" type="button" data-slide-prev aria-label="Previous image">&#8592;</button>
+    <button class="exp-slide-nav next" type="button" data-slide-next aria-label="Next image">&#8594;</button>
+    <div class="exp-slide-dots" role="tablist">
+      <button class="exp-dot is-active" type="button" data-slide-to="0" role="tab" aria-label="Image 1 of 3"></button>
+      <button class="exp-dot" type="button" data-slide-to="1" role="tab" aria-label="Image 2 of 3"></button>
+      <button class="exp-dot" type="button" data-slide-to="2" role="tab" aria-label="Image 3 of 3"></button>
+    </div>
+  </div>
+  <div class="experience-finding">
+    <p>The best measured lift-to-drag ratio was <strong>6.04 at 10&deg;</strong>, close to the predicted peak of about <strong>6.1 at 9&deg;</strong>. The agreement is partly a coincidence: measured lift and drag were both well below their predicted values there, so the ratio stayed similar.</p>
+  </div>
+  <ul class="experience-key-list">
+    <li><strong>Lift:</strong> the measured lift rose steadily with angle of attack, as predicted, but less steeply: about 0.081 per degree against 0.101, fitted from &minus;3&deg; to 8&deg;. The highest measured value was 0.77 at 10&deg;, against a predicted peak of about 1.2 at 9&deg;.</li>
+    <li><strong>Zero-lift angle:</strong> the model produced no lift at about 1.3&deg;, compared with about 0.2&deg; in the prediction.</li>
+    <li><strong>Drag:</strong> this was the main disagreement. The prediction was lowest near 0&deg; and then increased, while the measured drag fell from 0.29 at &minus;3&deg; to about 0.13 at 11&deg;. That change is much larger than the confidence intervals, so random scatter alone does not explain it.</li>
+  </ul>
+
+  <h3>What the Comparison Showed</h3>
+  <p>
+    The test supported the predicted lift trend and the angle for best lift-to-drag ratio, but not the drag prediction. Drag would normally rise as lift increases, so the falling measured drag suggests a systematic error in the drag measurement and needs further investigation before the values are used in design. Useful next checks would be the drag of the mounting hardware, and the zero reading and alignment of the rig.
+  </p>
+
+  <details class="aero-data">
+    <summary>View the data table</summary>
+    <div class="experience-table-wrap">
+    <table class="experience-table">
+      <thead><tr><th>Angle</th><th>C<sub>L</sub> meas.</th><th>C<sub>L</sub> pred.</th><th>C<sub>D</sub> meas.</th><th>C<sub>D</sub> pred.</th><th>L/D meas.</th><th>L/D pred.</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">&minus;3&deg;</th><td>&minus;0.297</td><td>&minus;0.30</td><td>0.293</td><td>0.19</td><td>&minus;1.01</td><td>&minus;1.6</td></tr>
+        <tr><th scope="row">&minus;2&deg;</th><td>&minus;0.228</td><td>&minus;0.22</td><td>0.227</td><td>0.18</td><td>&minus;1.00</td><td>&minus;1.2</td></tr>
+        <tr><th scope="row">&minus;1&deg;</th><td>&minus;0.151</td><td>&minus;0.16</td><td>0.235</td><td>0.18</td><td>&minus;0.64</td><td>&minus;0.9</td></tr>
+        <tr><th scope="row">0&deg;</th><td>&minus;0.089</td><td>&minus;0.03</td><td>0.191</td><td>0.17</td><td>&minus;0.46</td><td>&minus;0.1</td></tr>
+        <tr><th scope="row">1&deg;</th><td>&minus;0.020</td><td>0.13</td><td>0.185</td><td>0.17</td><td>&minus;0.11</td><td>0.8</td></tr>
+        <tr><th scope="row">2&deg;</th><td>0.046</td><td>0.24</td><td>0.182</td><td>0.18</td><td>0.25</td><td>1.4</td></tr>
+        <tr><th scope="row">3&deg;</th><td>0.136</td><td>0.32</td><td>0.163</td><td>0.18</td><td>0.83</td><td>1.8</td></tr>
+        <tr><th scope="row">4&deg;</th><td>0.249</td><td>0.39</td><td>0.166</td><td>0.19</td><td>1.50</td><td>2.1</td></tr>
+        <tr><th scope="row">5&deg;</th><td>0.307</td><td>0.45</td><td>0.159</td><td>0.20</td><td>1.93</td><td>2.3</td></tr>
+        <tr><th scope="row">6&deg;</th><td>0.416</td><td>0.50</td><td>0.139</td><td>0.21</td><td>3.00</td><td>2.4</td></tr>
+        <tr><th scope="row">7&deg;</th><td>0.504</td><td>0.70</td><td>0.115</td><td>0.22</td><td>4.39</td><td>3.2</td></tr>
+        <tr><th scope="row">8&deg;</th><td>0.582</td><td>0.86</td><td>0.127</td><td>0.23</td><td>4.58</td><td>3.8</td></tr>
+        <tr><th scope="row">9&deg;</th><td>0.643</td><td>1.23</td><td>0.127</td><td>0.20</td><td>5.07</td><td>6.1</td></tr>
+        <tr><th scope="row">10&deg;</th><td>0.769</td><td>1.17</td><td>0.127</td><td>0.22</td><td>6.04</td><td>5.2</td></tr>
+        <tr><th scope="row">11&deg;</th><td>0.735</td><td>0.98</td><td>0.127</td><td>0.27</td><td>5.79</td><td>3.7</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Predicted values were read from the original MATLAB plots, so they are approximate.</p>
+  </details>
+</section>
+
+<section class="experience-section-card experience-navigate-card">
+  <h2>Navigate</h2>
+  <div class="experience-page-cta">
+    <a class="btn btn-primary" href="index.html#projects">Back to Projects</a>
+    <a class="btn btn-outline" href="index.html#contact">Contact Me</a>
+  </div>
+</section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="full-experience-footer">
+    <div class="container full-experience-footer-inner">
+      <p>Manitha Pasandul</p>
+      <p>Wind-tunnel glider project detail page</p>
+    </div>
+  </footer>
+
+  <script src="js/detail-page.js?v=58"></script>
+</body>
+</html>

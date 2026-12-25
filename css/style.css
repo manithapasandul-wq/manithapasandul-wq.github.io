@@ -824,7 +824,7 @@ h1, h2, h3, h4 {
 /* Slideshow used as a project card picture. */
 .project-grid-single .project-card-slides { flex: 0 0 40%; width: 40%; align-self: center; border-radius: var(--radius-sm); }
 .project-grid-single .project-card-slides + .project-card-body { justify-content: center; }
-.project-grid-single .project-card-slides + .project-card-body .tag-row { margin: 0; }
+.project-grid-single .project-card-slides + .project-card-body .tag-row { margin: 0 0 18px; }
 .project-card-slides .exp-slide.is-contained { background: #eef0f6; }
 .project-card-slides .exp-slide.is-contained img { object-fit: contain; }
 .project-card-slides .exp-slide-dots { filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.7)); }
@@ -2214,3 +2214,6 @@ h1, h2, h3, h4 {
   .experience-grid { grid-template-columns: 1fr; }
   .exp-slide-nav { opacity: 1; }
 }
+
+/* Expandable data table on the wind-tunnel glider page. */
+.aero-data summary { cursor: pointer; color: var(--accent); font-weight: 600; }
