@@ -66,10 +66,10 @@
           </div>
         </div>
         <p class="full-experience-lead">
-          In this team project, a glider with a 40 cm wingspan was designed, fabricated, and tested in a wind tunnel. Its lift and drag were measured at 15 angles of attack, from &minus;3&deg; to 11&deg;, and compared with the values predicted during design.
+          In this team project, a small glider with a 40 cm wingspan was designed and manufactured to achieve maximum range at a pre-determined launch velocity, with a focus on aerodynamics and stability. Its performance at low Reynolds number was predicted theoretically in MATLAB and evaluated through wind-tunnel experiments.
         </p>
       </div>
-      <div class="experience-tag-row"><span class="tag">Wind-Tunnel Testing</span><span class="tag">Experimental Aerodynamics</span><span class="tag">XFLR5</span><span class="tag">MATLAB</span><span class="tag">Finite Wing Theory</span><span class="tag">Tail Sizing</span><span class="tag">CAD</span><span class="tag">Fabrication</span></div>
+      <div class="experience-tag-row"><span class="tag">Wind-Tunnel Testing</span><span class="tag">Experimental Aerodynamics</span><span class="tag">XFLR5</span><span class="tag">MATLAB</span><span class="tag">Finite Wing Theory</span><span class="tag">Tail Sizing</span><span class="tag">CAD</span><span class="tag">3D Printing</span><span class="tag">Load Sensors</span><span class="tag">Low Reynolds Number</span></div>
     </section>
     <div class="full-experience-layout is-single-column">
       <div class="full-experience-content">
@@ -79,17 +79,22 @@
 
   <h3>Design and Fabrication</h3>
   <p>
-    The aerofoil was selected in <strong>XFLR5</strong>. <strong>MATLAB</strong> was then used for the finite-wing analysis and tail sizing, and to predict the lift coefficient, drag coefficient, and lift-to-drag ratio before testing.
+    Several aerofoils were examined using <strong>XFLR5</strong>. <strong>MATLAB</strong> was then used for the finite-wing analysis and tail sizing, and to predict the glider&rsquo;s lift, drag, and lift-to-drag ratio before testing.
   </p>
   <p>
-    The wing was modelled in CAD as an open frame, with ribs joining the leading-edge and trailing-edge sections. The finished model has a covered wing, a tubular fuselage, and a separate tail.
+    The wing was modelled in CAD as an open frame, with ribs joining the leading-edge and trailing-edge sections. The glider was <strong>3D printed</strong> from lightweight materials.
   </p>
 
-  <h3>Wind-Tunnel Test</h3>
+  <h3>Wind-Tunnel Test Procedure</h3>
   <p>
-    The model was mounted on a test rig at the wind tunnel. Lift and drag coefficients were obtained at <strong>1&deg; steps from &minus;3&deg; to 11&deg;</strong>, giving 15 test points. Each point in the experimental graphs is a mean value, with bars showing its 95% confidence interval.
+    Forces were measured using <strong>two load sensors placed at 90&deg; to each other</strong>, at 1&deg; steps from &minus;3&deg; to 11&deg;. The procedure was:
   </p>
-
+  <ul class="experience-key-list">
+    <li>At each angle of attack, the readings were given a few seconds to settle, and <strong>20 repeat readings</strong> were then recorded per sensor.</li>
+    <li>The measurements were repeated at every angle with the wind tunnel off and subtracted from the wind-on values, to remove the effect of the glider&rsquo;s weight.</li>
+    <li>Outliers were discarded, and the remaining readings were averaged to reduce random error. The experimental graphs show these means with 95% confidence intervals.</li>
+    <li>The resulting forces were resolved into lift and drag and converted to coefficients.</li>
+  </ul>
   <h3>Experimental Results</h3>
   <div class="exp-media experience-media-slideshow is-uncropped" data-slideshow>
     <div class="exp-slides">
@@ -128,14 +133,24 @@
     <p>The best measured lift-to-drag ratio was <strong>6.04 at 10&deg;</strong>, close to the predicted peak of about <strong>6.1 at 9&deg;</strong>. The agreement is partly a coincidence: measured lift and drag were both well below their predicted values there, so the ratio stayed similar.</p>
   </div>
   <ul class="experience-key-list">
-    <li><strong>Lift:</strong> the measured lift rose steadily with angle of attack, as predicted, but less steeply: about 0.081 per degree against 0.101, fitted from &minus;3&deg; to 8&deg;. The highest measured value was 0.77 at 10&deg;, against a predicted peak of about 1.2 at 9&deg;.</li>
+    <li><strong>Lift:</strong> the measured lift followed the theoretical trend. The coefficients agreed to within 0.01 between &minus;3&deg; and &minus;1&deg;, but were lower than predicted at higher angles. The maximum was 0.77 at 10&deg;, compared with a predicted 1.23 at 9&deg;.</li>
     <li><strong>Zero-lift angle:</strong> the model produced no lift at about 1.3&deg;, compared with about 0.2&deg; in the prediction.</li>
-    <li><strong>Drag:</strong> this was the main disagreement. The prediction was lowest near 0&deg; and then increased, while the measured drag fell from 0.29 at &minus;3&deg; to about 0.13 at 11&deg;. That change is much larger than the confidence intervals, so random scatter alone does not explain it.</li>
+    <li><strong>Drag:</strong> this was the main disagreement. The measured drag coefficient fell from 0.29 at &minus;3&deg; and then stayed at about 0.13 from 8&deg; to 11&deg;, instead of increasing with angle of attack as predicted. The overall change is much larger than the confidence intervals, so random scatter alone does not explain it.</li>
   </ul>
 
-  <h3>What the Comparison Showed</h3>
+  <h3>Sources of Error</h3>
   <p>
-    The test supported the predicted lift trend and the angle for best lift-to-drag ratio, but not the drag prediction. Drag would normally rise as lift increases, so the falling measured drag suggests a systematic error in the drag measurement and needs further investigation before the values are used in design. Useful next checks would be the drag of the mounting hardware, and the zero reading and alignment of the rig.
+    The drag results suggest an inaccuracy in the drag measurements. Although the sensors were calibrated, their systematic uncertainties were not considered in the results, and the confidence intervals show random variation only. Other deviations may come from the linearised simplifications in the theory and from assumed parameters, such as the Oswald efficiency factor, whose exact value is unknown.
+  </p>
+
+  <h3>Limitations and Future Work</h3>
+  <p>
+    The wind-tunnel facilities available limited how completely the glider could be tested. Future work could include repeated calibration checks, particularly for the drag sensor, a check of the drag added by the mounting hardware, and a Kalman filter to reduce noise.
+  </p>
+
+  <h3>Lessons Learned</h3>
+  <p>
+    The project gave good experience in wind-tunnel testing procedures and sensor calibration, as well as insight into aerofoil performance, glider design, 3D finite-wing effects, lightweight materials, and 3D printing.
   </p>
 
   <details class="aero-data">

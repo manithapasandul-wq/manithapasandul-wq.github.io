@@ -544,8 +544,8 @@ const PORTFOLIO_DATA = {
           id: "wind-tunnel-glider",
           title: "Wind-Tunnel Testing of a Small-Scale Glider",
           summary:
-            "Designed a 40 cm wingspan glider, using XFLR5 for aerofoil selection and MATLAB for finite-wing analysis and tail sizing. The airframe was then fabricated and tested in a wind tunnel from \u22123\u00b0 to 11\u00b0, and its measured lift and drag were compared with predictions. The best measured lift-to-drag ratio was 6.04 at 10\u00b0.",
-          tools: ["XFLR5", "MATLAB", "Fabrication", "Wind-Tunnel Testing"],
+            "Designed a 40 cm wingspan glider, using XFLR5 for aerofoil selection and MATLAB for finite-wing analysis and tail sizing. The glider was 3D printed and tested in a wind tunnel from \u22123\u00b0 to 11\u00b0, and its measured lift and drag were compared with predictions. The best measured lift-to-drag ratio was 6.04 at 10\u00b0.",
+          tools: ["XFLR5", "MATLAB", "3D Printing", "Wind-Tunnel Testing"],
           // Two or more images turn the card picture into a slideshow.
           images: [
             { src: "assets/images/projects/wind-tunnel-glider/wind-tunnel-test.webp", caption: "The small-scale glider mounted on the test rig at the wind tunnel", position: "center 15%" },
