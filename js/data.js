@@ -734,12 +734,6 @@ const PORTFOLIO_DATA = {
   // Papers and manuscripts. Update "status" as each one progresses.
   publications: [
     {
-      title: "A Python-Based Framework for Conventional Surveillance UAV Design and Sensitivity-Guided Flying-Quality Tuning",
-      venue: "International Mechanical Engineering Research Symposium (iMERS) 2026",
-      status: "Under review",
-      description: "Conference paper, M.W.M. Pasandul et al. Based on the sensitivity study from my final-year research.",
-    },
-    {
       title: "Flight-Test Data Extraction and Comparison with Reduced-Order Model Predictions",
       venue: "Journal of Aeronautics, Astronautics and Aviation",
       status: "In preparation",
