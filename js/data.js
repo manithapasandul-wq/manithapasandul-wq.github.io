@@ -345,9 +345,11 @@ const PORTFOLIO_DATA = {
         "ME1823 – Basic Engineering Thermodynamics",
         "ME2093 – Mechanics of Machines I",
         "ME4220 – Principles of Naval Architecture",
+        "ME4162 – Flight Dynamics and Control",
       ],
       closing: [
-        "<strong>New Flight Dynamics practical:</strong> I designed a new laboratory practical based on the experimental flight-testing method from my final-year research. Students extract an aircraft\u2019s dynamic characteristics from real flight data, adding an experimental element to practicals that were previously simulation-based. It has been approved for future batches.",
+        "<strong>New Flight Dynamics practical:</strong> I designed a new laboratory practical for ME4162 based on the experimental flight-testing method from my final-year research. Students extract an aircraft\u2019s dynamic characteristics from real flight data, adding an experimental element to practicals that were previously simulation-based. It has been approved for future batches.",
+        "<strong>Guiding junior students:</strong> I also guide junior aeronautical batches in glider and UAV development, from design to fabrication.",
         "This experience has strengthened my technical knowledge, communication, teaching, and problem-solving skills while allowing me to guide students in applying theoretical engineering concepts to practical problems.",
       ],
       achievements: [
