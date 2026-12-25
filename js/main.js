@@ -110,31 +110,6 @@
     items.forEach((item) => observer.observe(item));
   }
 
-  /* ------------------------------------------------------------------ *
-   * SKILL BAR FILL (animates once visible)
-   * ------------------------------------------------------------------ */
-  function initSkillBars() {
-    const bars = $$(".skill-bar-fill");
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.style.width = entry.target.dataset.level + "%";
-          obs.unobserve(entry.target);
-        });
-      },
-      { threshold: 0.4 }
-    );
-    bars.forEach((bar) => observer.observe(bar));
-  }
-
-  function formatSkillProficiency(level) {
-    if (typeof level !== "number") return "";
-    if (level >= 90) return "Expert";
-    if (level >= 75) return "Advanced";
-    if (level >= 60) return "Intermediate";
-    return "Familiar";
-  }
 
   /* ------------------------------------------------------------------ *
    * BACK TO TOP
@@ -356,15 +331,7 @@
         (group) => `
       <div class="skill-card reveal">
         <h3>${group.category}</h3>
-        ${group.items
-          .map(
-            (skill) => `
-          <div class="skill-row">
-            <div class="skill-row-head"><span>${skill.name}</span><span>${formatSkillProficiency(skill.level)}</span></div>
-            <div class="skill-bar"><div class="skill-bar-fill" data-level="${skill.level}"></div></div>
-          </div>`
-          )
-          .join("")}
+        <ul class="skill-tags">${group.tags.map((tag) => `<li>${tag}</li>`).join("")}</ul>
       </div>`
       )
       .join("");
@@ -585,6 +552,21 @@
       "Using measurements to validate predictions and improve vehicle stability and performance.",
   };
 
+  function renderMemberships() {
+    $("#memberships-grid").innerHTML = PORTFOLIO_DATA.memberships
+      .map(
+        (m) => `
+      <div class="award-card reveal">
+        <div class="award-icon"><svg class="icon"><use href="#icon-cap"/></svg></div>
+        <div>
+          <h4>${m.title}</h4>
+          <div><span class="award-org">${m.grade}</span></div>
+        </div>
+      </div>`
+      )
+      .join("");
+  }
+
   function renderPublications() {
     $("#publications-grid").innerHTML = PORTFOLIO_DATA.publications
       .map(
@@ -624,7 +606,6 @@
       { key: "linkedin", icon: "linkedin", label: "LinkedIn" },
       { key: "github", icon: "github", label: "GitHub" },
       { key: "twitter", icon: "twitter", label: "Twitter / X" },
-      { key: "instagram", icon: "instagram", label: "Instagram" },
     ];
     const markup = icons
       .map(
@@ -653,6 +634,7 @@
     renderSkills();
     renderProjects();
     renderAwards();
+    renderMemberships();
     renderInterests();
     renderPublications();
     renderSocials();
@@ -663,7 +645,6 @@
     initMobileMenu();
     initNavActiveState();
     initRevealAnimations();
-    initSkillBars();
     initBackToTop();
     initModal();
   });

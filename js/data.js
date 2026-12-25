@@ -35,7 +35,6 @@ const PORTFOLIO_DATA = {
       linkedin: "https://www.linkedin.com/in/manitha-pasandul/",
       github: "https://github.com/manithapasandul-wq",
       twitter: "https://x.com/MPasandul",
-      instagram: "https://www.instagram.com/marshall_mathers_______/?hl=cs",
     },
   },
 
@@ -65,6 +64,7 @@ const PORTFOLIO_DATA = {
       classification: "First Class Division | GPA: 3.8/4.00",
       highlights: [
         "Dean’s List recognition in Semesters 2, 4, 6, 7, and 8.",
+        "Relevant coursework: Astronomy and Cosmology (A+), Turbomachinery and Aircraft Propulsion (A+), Fluid Mechanics (A+), Fluid Dynamics (A+), Flight Dynamics and Control, Control Systems Engineering, Aerodynamics, Computational Fluid Dynamics, and Numerical Methods.",
         "Final-year research focused on parametric sensitivity analysis and fine-tuning of fixed-wing UAV flight dynamics.",
         "Academic and project experience in CFD, FEA, CAD, MATLAB, flight testing, structural analysis, and propulsion systems.",
       ],
@@ -104,33 +104,31 @@ const PORTFOLIO_DATA = {
     },
   ],
 
-  // Skills grouped by category with dummy proficiency levels (0-100).
+  // Skills grouped by category, shown as plain lists.
   skills: [
     {
-      category: "CAD & Design",
-      items: [
-        { name: "SolidWorks", level: 92 },
-        { name: "AutoCAD", level: 85 },
-        { name: "Technical Drawing", level: 88 },
-        { name: "Mechanical Design", level: 87 },
-        { name: "Manufacturing", level: 76 },
-      ],
+      category: "Aerospace Software",
+      tags: ["AVL", "XFLR5", "XFOIL", "FLOW5"],
     },
     {
-      category: "Simulation & Analysis",
-      items: [
-        { name: "ANSYS", level: 80 },
-        { name: "CFD", level: 78 },
-        { name: "FEA", level: 82 },
-        { name: "MATLAB", level: 75 },
-      ],
+      category: "Analysis Methods",
+      tags: ["Vortex Lattice Method", "Blade Element Theory", "Eigenvalue & Modal Analysis", "Sensitivity Analysis", "FFT & Prony Analysis", "Multi-Objective Genetic Algorithms"],
+    },
+    {
+      category: "Experimental Methods",
+      tags: ["UAV Fabrication", "Flight Testing", "IMU Data Logging", "Wind-Tunnel Testing", "Strain Gauge Measurement", "Carbon Fibre Composites"],
+    },
+    {
+      category: "Simulation",
+      tags: ["ANSYS Fluent", "ANSYS Structural", "CFD", "FEA"],
+    },
+    {
+      category: "CAD & Design",
+      tags: ["SolidWorks", "AutoCAD", "Technical Drawing", "Mechanical Design", "Manufacturing"],
     },
     {
       category: "Programming & Management",
-      items: [
-        { name: "Python", level: 70 },
-        { name: "Project Management", level: 72 },
-      ],
+      tags: ["Python", "MATLAB", "Project Management"],
     },
   ],
 
@@ -741,6 +739,17 @@ const PORTFOLIO_DATA = {
   ],
 
 
+  memberships: [
+    {
+      title: "Institution of Mechanical Engineers (IMechE)",
+      grade: "Affiliate Student Member",
+    },
+    {
+      title: "Institution of Engineers Sri Lanka (IESL)",
+      grade: "Student Member",
+    },
+  ],
+
   awards: [
     {
       title: "First Class Division",
@@ -778,7 +787,7 @@ const PORTFOLIO_DATA = {
         "Team result among 45 electric vehicle teams at the Circuit de Barcelona-Catalunya, representing Sri Lanka with E2.",
     },
     {
-      title: "Aerodynamics Lead, Sri Lanka\u2019s First Formula Student Car",
+      title: "Aerodynamics Engineer, Sri Lanka\u2019s First Formula Student Car",
       organisation: "Falcon E Racing, University of Moratuwa",
       year: "E2 Programme",
       description:
