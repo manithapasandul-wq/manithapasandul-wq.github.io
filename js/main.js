@@ -231,7 +231,7 @@
                 ${images
                   .map(
                     (img, i) => `
-                  <figure class="exp-slide${i === 0 ? " is-active" : ""}" data-slide="${i}">
+                  <figure class="exp-slide${i === 0 ? " is-active" : ""}${img.fit === "contain" ? " is-contained" : ""}" data-slide="${i}">
                     <img src="${img.src}" alt="${img.caption}" loading="lazy" />
                   </figure>`
                   )
