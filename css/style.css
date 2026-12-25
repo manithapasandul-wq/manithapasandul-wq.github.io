@@ -394,6 +394,11 @@ h1, h2, h3, h4 {
 .about-text p { color: var(--text-muted); margin-bottom: 16px; font-size: 1.02rem; text-align: justify; text-justify: inter-word; }
 .about-text p:last-child { margin-bottom: 0; }
 
+.about-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.about-photo { margin: 0 auto; width: 100%; max-width: 370px; }
+.about-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-md); }
+.about-photo figcaption { margin-top: 12px; color: var(--text-muted); font-size: 0.88rem; text-align: center; }
+
 .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
 .stat-card {
   background: var(--surface);
