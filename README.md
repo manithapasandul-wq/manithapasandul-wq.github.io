@@ -47,7 +47,7 @@ Where to edit each part of the site:
 | What | Where |
 |---|---|
 | Profile photo | `assets/images/profile.jpg` — replace the file, or update `profile.profileImage` in `js/data.js` |
-| CV / resume | `assets/cv/Manitha_CV.pdf` — replace the file and update `profile.cvUrl` in `js/data.js` |
+| CV / resume | `assets/cv/Manitha_Pasandul_Resume_Portfolio.pdf` — replace the file and update `profile.cvUrl` in `js/data.js` |
 | Email / phone / location | `profile` object in `js/data.js` |
 | Social links (LinkedIn, GitHub, Twitter/X, Instagram) | `profile.socials` in `js/data.js` |
 | Education, experience, skills, awards, interests | Corresponding arrays in `js/data.js` |
