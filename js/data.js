@@ -151,14 +151,14 @@ const PORTFOLIO_DATA = {
       organisation: "SriLankan Airlines Engineering",
       period: "January 2025 — June 2025",
       summary: [
-        "Completed a nearly five-month industrial training placement at SriLankan Airlines Engineering, gaining practical knowledge across seven specialised workshops, including the Engine Module, NDT, and Paint and Composite Workshops, as well as base-maintenance and battery facilities supporting Airbus A320-family and A330 aircraft.",
+        "Completed a five-month industrial training placement at SriLankan Airlines Engineering, gaining practical knowledge across seven specialised workshops, including the Engine Module, NDT, and Paint and Composite Workshops, as well as base-maintenance and battery facilities supporting Airbus A320-family and A330 aircraft.",
         "The training strengthened my understanding of aircraft systems, inspection methods, technical documentation, quality control, and aviation safety procedures, while developing my attention to detail, experimental discipline, teamwork, and practical engineering awareness.",
       ],
       details: [
         {
           title: "Training Overview",
           paragraphs: [
-            "Completed a nearly five-month industrial training placement at SriLankan Airlines Engineering, gaining practical exposure to aircraft maintenance, component overhaul, inspection, repair, engineering documentation, and aviation safety. The training covered line and base maintenance operations, specialised component workshops, and maintenance practices used for Airbus A320-family and A330 aircraft.",
+            "Completed a five-month industrial training placement at SriLankan Airlines Engineering, gaining practical exposure to aircraft maintenance, component overhaul, inspection, repair, engineering documentation, and aviation safety. The training covered line and base maintenance operations, specialised component workshops, and maintenance practices used for Airbus A320-family and A330 aircraft.",
           ],
         },
         {
