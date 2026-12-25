@@ -4,21 +4,21 @@ A modern, responsive personal portfolio for **Manitha Pasandul**, a Mechanical
 Engineering graduate from the University of Moratuwa. Built as a static site
 (HTML/CSS/vanilla JS) so it deploys directly to GitHub Pages with no build step.
 
-> **This site is filled with placeholder/dummy content.** No real personal
-> information is used except the name and degree. See "Replacing placeholder
-> content" below before publishing.
+Live site: <https://manithapasandul-wq.github.io/>
 
 ## Structure
 
 ```
 index.html          Page markup (all sections + icon sprite + project modal)
 css/style.css        Design system: theme variables, layout, components, animations
-js/data.js           All dummy content in one place (profile, education, experience,
-                      skills, projects, awards, interests) + a placeholder-image generator
+js/data.js           All homepage content in one place (profile, education, experience,
+                      skills, projects, awards, interests)
 js/main.js           Rendering + interactivity: theme toggle, nav, scroll reveal,
-                      project filter/modal, contact form, back-to-top
-assets/images/        Placeholder profile photo + favicon (inline SVG, no external requests)
-assets/cv/            Sample/dummy CV PDF
+                      project filter/modal, back-to-top
+*.html               Detail pages for individual projects and experience
+js/detail-page.js    Interactivity for the detail pages
+assets/images/        Profile photo, favicon, and experience/project images
+assets/cv/            CV PDF
 ```
 
 Content is data-driven: sections like Skills, Projects, Experience, Education,
@@ -40,19 +40,18 @@ python3 -m http.server 8000
 2. In the repo settings → **Pages**, set the source to the branch/folder you pushed to.
 3. GitHub Pages will serve `index.html` directly — no build step needed.
 
-## Replacing placeholder content
+## Updating content
 
-Every spot that needs real data is marked with a `REPLACE-ME` comment. The main ones:
+Where to edit each part of the site:
 
 | What | Where |
 |---|---|
-| Profile photo | `assets/images/profile-placeholder.svg` — replace the file (e.g. `profile.jpg`) and update `profile.profileImage` in `js/data.js` |
+| Profile photo | `assets/images/profile.jpg` — replace the file, or update `profile.profileImage` in `js/data.js` |
 | CV / resume | `assets/cv/Manitha_CV.pdf` — replace the file and update `profile.cvUrl` in `js/data.js` |
 | Email / phone / location | `profile` object in `js/data.js` |
 | Social links (LinkedIn, GitHub, Twitter/X, Instagram) | `profile.socials` in `js/data.js` |
 | Education, experience, skills, awards, interests | Corresponding arrays in `js/data.js` |
-| Projects (summary, objectives, challenges, methodology, outcomes, images) | `projectCategories` array in `js/data.js` — project images use a generated SVG placeholder (`placeholderImage()`); swap `image`/`gallery` fields for real photos |
-| Contact form | `#contact-form` in `index.html` is intentionally non-functional (demo only) — wire it up to a real form backend (e.g. Formspree, Netlify Forms, or a custom API) when ready |
+| Projects (summary, objectives, challenges, methodology, outcomes, images) | `projectCategories` array in `js/data.js` — set photos with the `image`/`gallery` fields |
 
 ## Features
 
