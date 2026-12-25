@@ -54,7 +54,7 @@
       <p class="full-experience-subtitle">Department of Mechanical Engineering &middot; University of Moratuwa</p>
       <div class="full-experience-hero-body">
         <p class="full-experience-lead">
-          The project established a complete workflow for connecting UAV geometric design with its actual flight-dynamic behaviour. First, a parametric sensitivity analysis was conducted to determine how changes in major geometric and mass-related parameters influence the short-period, phugoid, Dutch-roll, roll-subsidence, and spiral modes. Based on the developed numerical framework, a fixed-wing UAV was then fabricated and equipped with an APM 2.8 flight controller to provide control, stabilization, navigation, and initial flight-data recording capabilities. During flight testing, several practical limitations were identified in both the fabricated aircraft and the original data-acquisition method. Therefore, an independent Arduino-based data-acquisition system was developed using an IMU, Kalman filtering, SD-card storage, and an input-identification mechanism. After difficulties were encountered while obtaining reliable modal responses from the first fabricated UAV, a stable Blu-Baby RC aircraft was used as an additional validation platform. The recorded pitch-angle and pitch-rate responses were pre-processed and analysed using FFT and Prony&rsquo;s method to estimate the experimental dynamic-mode characteristics and compare them with the numerical predictions.
+          This was a team project that connected UAV geometric design with actual flight-dynamic behaviour. A teammate developed the modular UAV design framework. <strong>My own work was the sensitivity analysis, the flying-quality tuning method, and the UAV fabrication, data acquisition, flight testing, and modal identification.</strong> First, a parametric sensitivity analysis was conducted to determine how changes in major geometric and mass-related parameters influence the short-period, phugoid, Dutch-roll, roll-subsidence, and spiral modes. Based on the numerical results, a fixed-wing UAV was then fabricated and equipped with an APM 2.8 flight controller to provide control, stabilization, navigation, and initial flight-data recording capabilities. During flight testing, several practical limitations were identified in both the fabricated aircraft and the original data-acquisition method. Therefore, an independent Arduino-based data-acquisition system was developed using an IMU, Kalman filtering, SD-card storage, and an input-identification mechanism. After difficulties were encountered while obtaining reliable modal responses from the first fabricated UAV, a stable Blu-Baby RC aircraft was used as an additional validation platform. The recorded pitch-angle and pitch-rate responses were pre-processed and analysed using FFT and Prony&rsquo;s method to estimate the experimental dynamic-mode characteristics and compare them with the numerical predictions.
         </p>
         <div class="exp-media experience-media-slideshow full-experience-hero-media" data-slideshow>
           <div class="exp-slides">
@@ -132,7 +132,7 @@
   </p>
   <h3>Baseline UAV Configuration</h3>
   <p>
-    A baseline UAV configuration was established using the developed Python-based flight-dynamics framework. This configuration included the aircraft&rsquo;s:
+    A baseline UAV configuration was established using the team&rsquo;s Python-based framework. This configuration included the aircraft&rsquo;s:
   </p>
   <ul class="experience-key-list">
     <li>Main-wing geometry</li>
@@ -175,7 +175,7 @@
   </p>
   <h3>Sensitivity Analysis Procedure</h3>
   <p>
-    The sensitivity analysis process followed a repeated numerical workflow. First, the baseline geometry and operating conditions were supplied to the flight-dynamics framework. The selected parameter was then changed incrementally while the other input conditions were kept unchanged where possible.
+    The sensitivity analysis process followed a repeated numerical workflow. First, the baseline geometry and operating conditions were supplied to the team&rsquo;s framework. The selected parameter was then changed incrementally while the other input conditions were kept unchanged where possible.
   </p>
   <p>
     For each modified configuration, the framework automatically:
@@ -370,7 +370,7 @@
   </div>
   <h3>Purpose of UAV Fabrication</h3>
   <p>
-    A physical fixed-wing UAV was fabricated to support experimental flight testing and validate the dynamic behaviour predicted by the developed framework. The aircraft was designed as a lightweight conventional UAV with sufficient structural strength and internal space for the propulsion system, flight controller, receiver, sensors, battery, and data-acquisition equipment.
+    A physical fixed-wing UAV was fabricated to support experimental flight testing and validate the dynamic behaviour predicted by the numerical models. The aircraft was designed as a lightweight conventional UAV with sufficient structural strength and internal space for the propulsion system, flight controller, receiver, sensors, battery, and data-acquisition equipment.
   </p>
   <h3>Airframe Fabrication</h3>
   <p>
@@ -455,7 +455,7 @@
   </p>
   <h3>Validation Using the Blu-Baby Aircraft</h3>
   <p>
-    A Blu-Baby RC aircraft was selected as a secondary validation platform because it had more stable and predictable flight behaviour. Its geometry, mass properties, centre of gravity position, and operating condition were first entered into the developed numerical framework. The Arduino data-acquisition system was then installed on the Blu-Baby aircraft. The same IMU, Kalman filter, SD-card recording, and toggle-switch marking method were used so that the experimental procedure remained consistent.
+    A Blu-Baby RC aircraft was selected as a secondary validation platform because it had more stable and predictable flight behaviour. Its geometry, mass properties, centre of gravity position, and operating condition were first entered into the team&rsquo;s numerical framework. The Arduino data-acquisition system was then installed on the Blu-Baby aircraft. The same IMU, Kalman filter, SD-card recording, and toggle-switch marking method were used so that the experimental procedure remained consistent.
   </p>
   <p>
     During testing, the aircraft was brought to an approximately steady flight condition before an elevator doublet was applied. The resulting pitch-angle and pitch-rate responses were recorded for post-processing.
@@ -494,7 +494,7 @@
     The initial difficulties experienced with the fabricated UAV led to the development of an improved Arduino-based data-acquisition and pre-processing method. The Blu-Baby aircraft provided a more stable platform for collecting clean pitch-response data.
   </p>
   <p>
-    The final workflow combined IMU measurement, Kalman filtering, toggle-switch input identification, data-window extraction, FFT analysis, and Prony-based modal identification. This enabled the experimental short-period response to be compared with the predictions of the developed flight-dynamics framework.
+    The final workflow combined IMU measurement, Kalman filtering, toggle-switch input identification, data-window extraction, FFT analysis, and Prony-based modal identification. This enabled the experimental short-period response to be compared with the predictions of the team&rsquo;s framework.
   </p>
 </section>
 

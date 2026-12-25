@@ -403,10 +403,10 @@
                 : `<p>${project.summary}</p>`;
               const action = project.cardLinksToPage && project.detailPage
                 ? `<a class="see-more-btn" href="${project.detailPage}">${project.detailPageLabel || "Explore the full project"} <svg class="icon"><use href="#icon-arrow-right"/></svg></a>`
-                : `<button class="see-more-btn" data-project-id="${project.id}">See More <svg class="icon"><use href="#icon-arrow-right"/></svg></button>`;
+                : !project.objectives ? "" : `<button class="see-more-btn" data-project-id="${project.id}">See More <svg class="icon"><use href="#icon-arrow-right"/></svg></button>`;
               return `
               <article class="project-card reveal">
-                <div class="project-card-img${project.imageFit === "contain" ? " is-contained" : ""}"><img src="${project.image}" alt="${project.title}" loading="lazy" /></div>
+                ${project.image ? `<div class="project-card-img${project.imageFit === "contain" ? " is-contained" : ""}"><img src="${project.image}" alt="${project.title}" loading="lazy" /></div>` : ""}
                 <div class="project-card-body">
                   <h4>${project.title}</h4>
                   ${blurb}
@@ -563,6 +563,22 @@
       "Using measurements to validate predictions and improve vehicle stability and performance.",
   };
 
+  function renderPublications() {
+    $("#publications-grid").innerHTML = PORTFOLIO_DATA.publications
+      .map(
+        (pub) => `
+      <div class="award-card reveal">
+        <div class="award-icon"><svg class="icon"><use href="#icon-cap"/></svg></div>
+        <div>
+          <h4>${pub.title}</h4>
+          <div><span class="award-org">${pub.venue}</span><span class="award-year">${pub.status}</span></div>
+          <p>${pub.description}</p>
+        </div>
+      </div>`
+      )
+      .join("");
+  }
+
   function renderInterests() {
     const html = PORTFOLIO_DATA.interests
       .map(
@@ -616,6 +632,7 @@
     renderProjects();
     renderAwards();
     renderInterests();
+    renderPublications();
     renderSocials();
     initFooterYear();
 

@@ -42,7 +42,7 @@ const PORTFOLIO_DATA = {
   about: {
     paragraphs: [
       "I am a Mechanical Engineering graduate, specialized in the <strong>Aeronautical Stream</strong> at the University of Moratuwa, one of Sri Lanka’s leading engineering universities. My research interests lie in astrodynamics, spacecraft guidance and control, hypersonic aerodynamics, and flight dynamics.",
-      "My primary research is my final-year project on fixed-wing UAV flight dynamics, which combines aerodynamic modelling, dynamic stability analysis, simulation, and flight-test data to evaluate and fine-tune UAV behaviour. As part of the research framework developed through this project, I designed, fabricated, instrumented, and flight-tested a complete fixed-wing UAV, enabling simulation results to be validated against actual flight performance.",
+      "My primary research is my final-year project on fixed-wing UAV flight dynamics, which combines aerodynamic modelling, dynamic stability analysis, simulation, and flight-test data to evaluate and fine-tune UAV behaviour. Using a modular UAV design framework developed by a teammate, I studied how changes in aircraft geometry affect dynamic stability and proposed a sensitivity-guided method for tuning it. I also designed, fabricated, instrumented, and flight-tested fixed-wing UAVs so that predictions could be compared with measured flight behaviour.",
       "My other major projects include propeller design and performance analysis using Blade Element Theory, the analytical structural design of a sailplane wing, and the FEA modelling and experimental validation of an aircraft wing structure using a dedicated test apparatus. I also served as an aerodynamics engineer for Sri Lanka’s first Formula Student car project, leading the aerodynamic package development for the team’s second vehicle, E2.",
       "Together, these projects have provided me with a strong foundation in CFD, FEA, CAD, MATLAB, analytical modelling, data analysis, and experimental testing. My industrial training at SriLankan Airlines further connected this academic experience with practical aircraft engineering through exposure to the Engine Module, NDT, Structures, Paint and Composite, and Wheels and Brakes Workshops.",
       "Looking ahead, I want to take this work from aircraft to spacecraft. My UAV research compared reduced-order predictions with flight-test data, and the differences showed me which modelling assumptions needed to improve. I hope to bring that approach to doctoral research in <strong>astrodynamics</strong>, spacecraft guidance and control, and <strong>hypersonic aerodynamics</strong>, which come together when a vehicle enters an atmosphere. My long-term goal is to help make space missions safer and more reliable through models that are both efficient and trustworthy. I am currently seeking PhD opportunities in these areas.",
@@ -149,7 +149,7 @@ const PORTFOLIO_DATA = {
       type: "Industrial Training",
       position: "Trainee Aeronautical Engineer",
       organisation: "SriLankan Airlines Engineering",
-      period: "December 2024 — May 2025",
+      period: "January 2025 — June 2025",
       summary: [
         "Completed a six-month industrial training placement at SriLankan Airlines Engineering, gaining practical knowledge across seven specialised workshops, including the Engine Module, NDT, and Paint and Composite Workshops, as well as base-maintenance and battery facilities supporting Airbus A320-family and A330 aircraft.",
         "The training strengthened my understanding of aircraft systems, inspection methods, technical documentation, quality control, and aviation safety procedures, while developing my attention to detail, experimental discipline, teamwork, and practical engineering awareness.",
@@ -387,8 +387,8 @@ const PORTFOLIO_DATA = {
             "Final-year research connecting UAV geometric design to real flight-dynamic behaviour through parametric sensitivity analysis, fabrication, flight testing, and modal identification.",
           // Shown on the home-page card in place of the one-line summary.
           cardSummary: [
-            "Developed and experimentally validated a flight-dynamics framework for small conventional fixed-wing UAVs by combining AVL-based stability analysis, geometric sensitivity studies, aircraft fabrication, onboard flight-data acquisition, and system-identification techniques. The project evaluated key dynamic modes, investigated how aircraft design parameters influence stability, and compared predicted responses with flight-test data obtained from instrumented UAV platforms.",
-            "The work included automating aerodynamic and dynamic analyses, designing and fabricating a 2.5 m wingspan UAV, integrating an APM 2.8 flight controller, and developing an Arduino-based IMU and SD-card data-logging system. Flight responses were processed using FFT and Prony analysis to estimate modal characteristics and validate the predicted short-period behaviour using experimental flight data with the use of MATLAB.",
+            "Using a modular UAV design framework developed by a teammate, I investigated the flight dynamics of small conventional fixed-wing UAVs through AVL-based stability analysis, geometric sensitivity studies, aircraft fabrication, onboard flight-data acquisition, and system identification. The project evaluated key dynamic modes, investigated how aircraft design parameters influence stability, and compared predicted responses with flight-test data obtained from instrumented UAV platforms.",
+            "My work included the parametric sensitivity study, a sensitivity-guided method for tuning flying qualities, designing and fabricating two UAVs (one with a 2.5 m wingspan), integrating an APM 2.8 flight controller, and developing an Arduino-based IMU and SD-card data-logging system. Flight responses were processed using FFT and Prony analysis to estimate modal characteristics and validate the predicted short-period behaviour using experimental flight data with the use of MATLAB.",
           ],
           tools: ["Python", "AVL", "ArduPilot", "Arduino", "MATLAB", "Prony\u2019s Method"],
           image: "assets/images/projects/fyp/g1.webp",
@@ -401,12 +401,12 @@ const PORTFOLIO_DATA = {
           objectives: [
             "Identify how geometric and mass-related design parameters influence the short-period, phugoid, Dutch-roll, roll-subsidence, and spiral modes.",
             "Improve inherent stability through airframe geometry before relying on stability-augmentation systems.",
-            "Fabricate, instrument, and flight-test a fixed-wing UAV to validate the numerical framework against measured flight data.",
+            "Fabricate, instrument, and flight-test a fixed-wing UAV to compare the numerical predictions with measured flight data.",
           ],
           challenges:
             "The fabricated UAV showed roll-related instability and needed frequent corrective pilot inputs, making a clean natural response after an elevator doublet hard to capture. Structural vibration affecting the IMU, control-surface backlash, servo delay, wind disturbance, a limited flying area and take-off distance, and damage during repeated test attempts all reduced the reliability of the modal identification. The APM 2.8 sampling rate and onboard memory were also insufficient for resolving rapid short-period oscillations.",
           methodology:
-            "A Python-based flight-dynamics framework automatically updated the UAV geometry, generated AVL input files, executed AVL, extracted stability derivatives and eigenvalues, identified the dynamic modes, and computed natural frequencies, damping ratios, and time constants for every configuration \u2014 allowing many geometries to be swept without preparing separate models by hand. Normalised sensitivity, the percentage change in a dynamic characteristic per one-percent change in a parameter, was used to compare parameters with different units and ranges. A 2.5 m-span UAV was then fabricated using carbon-fibre spar tubes, laser-cut plywood ribs, a welded aluminium wing box, and a 3D-printed fuselage pod, and integrated with an APM 2.8 running ArduPilot fixed-wing firmware. After the APM logging proved insufficient, an independent Arduino Nano, IMU, and SD-card system with Kalman filtering and a toggle-switch input marker was developed, and a stable Blu-Baby RC aircraft was added as a second validation platform. Recorded pitch-angle and pitch-rate responses were windowed and analysed using FFT and Prony\u2019s method.",
+            "The team\u2019s Python-based framework automatically updated the UAV geometry, generated AVL input files, executed AVL, extracted stability derivatives and eigenvalues, identified the dynamic modes, and computed natural frequencies, damping ratios, and time constants for every configuration \u2014 allowing many geometries to be swept without preparing separate models by hand. Normalised sensitivity, the percentage change in a dynamic characteristic per one-percent change in a parameter, was used to compare parameters with different units and ranges. A 2.5 m-span UAV was then fabricated using carbon-fibre spar tubes, laser-cut plywood ribs, a welded aluminium wing box, and a 3D-printed fuselage pod, and integrated with an APM 2.8 running ArduPilot fixed-wing firmware. After the APM logging proved insufficient, an independent Arduino Nano, IMU, and SD-card system with Kalman filtering and a toggle-switch input marker was developed, and a stable Blu-Baby RC aircraft was added as a second validation platform. Recorded pitch-angle and pitch-rate responses were windowed and analysed using FFT and Prony\u2019s method.",
           technologies: [
             "Python",
             "AVL (Athena Vortex Lattice)",
@@ -535,6 +535,14 @@ const PORTFOLIO_DATA = {
           detailPage: "2m-glider.html",
           detailPageLabel: "Explore the full project",
           cardLinksToPage: true,
+        },
+        {
+          id: "wind-tunnel-glider",
+          title: "Wind-Tunnel Testing of a Small-Scale Glider",
+          summary:
+            "Designed a 40 cm wingspan glider, using XFLR5 for aerofoil selection and MATLAB for finite-wing analysis and tail sizing. I then fabricated the airframe and validated its predicted lift and drag characteristics through wind-tunnel testing.",
+          tools: ["XFLR5", "MATLAB", "Fabrication", "Wind-Tunnel Testing"],
+          // No photo yet: add an "image" path here and the card will show it.
         },
       ],
     },
@@ -720,6 +728,22 @@ const PORTFOLIO_DATA = {
       year: "E2 Programme",
       description:
         "Led the aerodynamic package development for E2, the second vehicle of Sri Lanka\u2019s first Formula Student car project, from CFD optimisation through composite manufacture to vehicle integration.",
+    },
+  ],
+
+  // Papers and manuscripts. Update "status" as each one progresses.
+  publications: [
+    {
+      title: "A Python-Based Framework for Conventional Surveillance UAV Design and Sensitivity-Guided Flying-Quality Tuning",
+      venue: "International Mechanical Engineering Research Symposium (iMERS) 2026",
+      status: "Under review",
+      description: "Conference paper, M.W.M. Pasandul et al. Based on the sensitivity study from my final-year research.",
+    },
+    {
+      title: "Flight-Test Data Extraction and Comparison with Reduced-Order Model Predictions",
+      venue: "Journal of Aeronautics, Astronautics and Aviation",
+      status: "In preparation",
+      description: "Manuscript on identifying a UAV\u2019s dynamic characteristics from flight data and comparing them with model predictions. Working title.",
     },
   ],
 

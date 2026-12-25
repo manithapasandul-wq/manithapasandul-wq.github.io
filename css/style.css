@@ -380,6 +380,7 @@ h1, h2, h3, h4 {
   color: var(--text);
 }
 .subsection-title .icon { color: var(--accent); width: 1.3em; height: 1.3em; }
+.interests-grid + .subsection-title { margin-top: 56px; }
 
 /* ==========================================================================
    ABOUT
