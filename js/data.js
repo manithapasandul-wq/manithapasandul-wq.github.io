@@ -276,13 +276,13 @@ const PORTFOLIO_DATA = {
     {
       id: "falcon-e-racing",
       images: [
-        { src: "assets/images/experience/falcon/fss-2026-pit-straight.webp", caption: "E2 at Formula Student Spain 2026, Circuit de Barcelona-Catalunya" },
         { src: "assets/images/experience/falcon/fss-2026-rear-wing.webp", caption: "E2\u2019s rear wing at Formula Student Spain 2026" },
-        { src: "assets/images/experience/falcon/fss-2026-car-14.webp", caption: "Car 14, representing Sri Lanka and the University of Moratuwa" },
         { src: "assets/images/experience/falcon/e2-night.webp", caption: "E2 with its completed aerodynamic package" },
+        { src: "assets/images/experience/falcon/fss-2026-car-14.webp", caption: "Car 14, representing Sri Lanka and the University of Moratuwa" },
         { src: "assets/images/experience/falcon/vehicle-launch.webp", caption: "E2 vehicle launch — Unleashed 2G" },
         { src: "assets/images/experience/falcon/e2-track.webp", caption: "E2 during track testing" },
         { src: "assets/images/experience/falcon/e2-runway.webp", caption: "E2 at the runway test venue" },
+        { src: "assets/images/experience/falcon/fss-2026-pit-straight.webp", caption: "E2 at Formula Student Spain 2026, Circuit de Barcelona-Catalunya" },
       ],
       detailPage: "falcon-e-racing.html",
       detailPageLabel: "View Full Experience",
